@@ -30,7 +30,7 @@ The dashboard helps analyze sales data through interactive visualizations and fi
 
 ## 🖼️ Dashboard Preview
 
-![Power BI Sales Dashboard](PowerBi-Screenshot.png)
+![PowerBI-Mobile-Sales-Dashboard](PowerBi_Dashboard.png) 
 
 ## 📂 Project File
 The Power BI dashboard file is included in this repository.
